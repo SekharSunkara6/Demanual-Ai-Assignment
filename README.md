@@ -130,6 +130,3 @@ Swagger UI docs: [https://demanual-ai-assignment.onrender.com/docs](https://dema
 - Deployed on Render with environment variables securing API keys.
 - For scaling, plan to use caching, async queues, cloud-managed DB, and microservices.
 
-***
-
-Happy coding with Demanual AI! 🚀
