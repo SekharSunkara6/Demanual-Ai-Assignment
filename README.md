@@ -28,7 +28,7 @@ Welcome to **Demanual AI**, an AI-powered API service that dynamically fetches t
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/demanual-ai-assignment.git
+git clone https://github.com/SekharSunkara6/Demanual-Ai-Assignment.git
 cd demanual-ai-assignment
 ```
 
@@ -99,8 +99,7 @@ Use this endpoint to generate a LinkedIn post based on a topic.
 
 ## Deployment
 
-The app is deployed on **Render** at:  
-[https://demanual-ai-assignment.onrender.com](https://demanual-ai-assignment.onrender.com)  
+The app is deployed on **Render** at: [https://demanual-ai-assignment.onrender.com](https://demanual-ai-assignment.onrender.com)  
 Swagger UI docs: [https://demanual-ai-assignment.onrender.com/docs](https://demanual-ai-assignment.onrender.com/docs)
 
 ### Deployment Steps:
