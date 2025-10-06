@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langchain
+langchain-google-genai
+google-generativeai
+requests
+python-dotenv
+pydantic
+duckduckgo-search
+langchain_community
+ddgs
+requests 
+
